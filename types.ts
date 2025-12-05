@@ -1,0 +1,1 @@
+export type Page = 'home' | 'about' | 'contact' | 'information' | 'blog' | 'program-preschool' | 'program-elementary' | 'program-middle' | 'program-secondary';
